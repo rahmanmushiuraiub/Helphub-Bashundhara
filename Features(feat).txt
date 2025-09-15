@@ -1,0 +1,11 @@
+feat: implement user signup with email & password validation
+
+feat: add login functionality with session management
+
+feat: integrate weather API to display city-wise forecast
+
+feat: add file upload feature with size restriction
+
+feat: create dashboard with analytics chart
+
+feat: implement contact form with email notification

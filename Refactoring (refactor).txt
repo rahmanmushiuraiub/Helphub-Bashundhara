@@ -1,0 +1,7 @@
+refactor: modularize authentication logic into separate service
+
+refactor: restructure dashboard code into reusable components
+
+refactor: optimize API call handling using async/await
+
+refactor: clean up redundant validation logic in signup

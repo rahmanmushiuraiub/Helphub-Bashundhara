@@ -1,0 +1,7 @@
+docs: add setup instructions for local development in README
+
+docs: update API usage guide for weather integration
+
+docs: include contribution guidelines and code of conduct
+
+docs: add system architecture diagram to documentation

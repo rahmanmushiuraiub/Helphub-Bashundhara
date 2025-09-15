@@ -1,0 +1,7 @@
+style: format all JS and CSS files with Prettier
+
+style: remove unused CSS classes in dashboard
+
+style: fix inconsistent indentation in signup form component
+
+style: update button styles for better UI consistency
